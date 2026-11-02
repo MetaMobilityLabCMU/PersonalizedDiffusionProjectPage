@@ -292,7 +292,7 @@
       <!-- TODO: Replace with your teaser video -->
       <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata">
         <!-- TODO: Add your video file path here -->
-        <source src="static/videos/PersonalizedDiffusionModelResearchVideo.mp4" type="video/mp4">
+        <source src="static/videos/PersonalizedDiffusionModelResearchVideo.mov" type="video/mp4">
       </video>
       <!-- TODO: Replace with your video description -->
       <h2 class="subtitle has-text-centered">
@@ -461,13 +461,15 @@
             <b>Performance under various source speed conditions</b> </h2>
           <img src="static/images/speed_analysis.png" alt="Second result visualization" >
           <h2 class="subtitle has-text-centered">
-            <b>(a)</b> Able-bodied MAE per
-            source speed across evaluated models.<br>
-            <b><i style="color: #023020;">0.41&deg; range of average error so the model remains robust regardless of source speed</i></b><br>
-            <br><b>(b)</b> Impact of source speed availability on able-bodied data.<br>
-            <b><i style="color: #023020;">Only a 0.38&deg; decrease between one and four speeds, showing one source speed is sufficient for personalized generation</i></b>
-            <br><br><b>(c)</b> Average able-bodied MAE across source-target speed distance.
-            <br><b><i style="color: #023020;">Error below 5&deg; for non-diagonal pairings with only 1.5&deg; of variability</i></b>
+            <b>(a)</b> Baseline model comparison.<br>
+            <b><i style="color: #023020;">The diffusion model consistently outperformed the deterministic transformer and TCN baselines across source speeds, achieving 3.8&deg; MAE compared to 10.4&deg;, 7.2&deg;, and 8.2&deg;, respectively</i></b><br>
+            <br><b>(b)</b> Auxiliary loss ablations.<br>
+            <b><i style="color: #023020;">Removing the identity and subject preservation losses had minimal impact on able-bodied MAE, although the full model achieved better generalization to stroke subjects</i></b>
+            <br><br><b>(c)</b> Source-speed availability.
+            <br><b><i style="color: #023020;">Increasing the number of available source speeds from one to four by only 0.1&deg;, showing one source speed if sufficient for personalized generation</i></b>
+            <br><br><b>(d)</b> Source-target speed distance.<br>
+            <b><i style="color: #023020;">Average MAE increased with source-target speed distance but remained below 5&deg; for all evaluated distances</i></b>
+            
           </h2>
         </div>
 
@@ -488,7 +490,7 @@
           <h2 class="subtitle has-text-centered">
             Generated
             and ground-truth cadence are shown for <b>(a)</b> able-bodied and <b>(b)</b> stroke individuals
-            <br><b><i style="color: #023020;">6.8% average error for able-bodied subjects and 7.4% average error for stroke subjects indicating temporal consistency in the generated data.</i></b>
+            <br><b><i style="color: #023020;">8.5% average error for able-bodied subjects and 9.0% average error for stroke subjects indicating temporal consistency in the generated data.</i></b>
           </h2>
         </div>
       </div>
